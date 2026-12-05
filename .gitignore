@@ -1,0 +1,6 @@
+media/
+cache/
+__pycache__/
+*.pyc
+*.part
+.venv/
